@@ -1,0 +1,9 @@
+{
+  "_hash": "V0wkLNxKONPIb0JYC2GU3oi2swx35ma2-e4h9y4t2g4",
+  "project": {
+    "rootDir": "/var/www/open-source/repros/unimport-v5.3-type-assertions-issue"
+  },
+  "versions": {
+    "nuxt": "4.1.2"
+  }
+}

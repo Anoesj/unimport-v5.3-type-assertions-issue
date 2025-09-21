@@ -1,0 +1,1 @@
+export { default } from "file:///var/www/open-source/repros/unimport-v5.3-type-assertions-issue/node_modules/.pnpm/@nuxt+vite-builder@4.1.2_magicast@0.3.5_rollup@4.52.0_terser@5.44.0_typescript@5.9.2_vu_7d36c39ec01b3dd9aeda354b0ddff55e/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
